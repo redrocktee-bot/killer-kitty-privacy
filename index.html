@@ -24,11 +24,11 @@
 </style>
 </head>
 <body>
-<h1>Privacy info — The Final Dayz (PvE and PvP)</h1>
+<h1>Privacy info — The Final Dayz (PvE) and The Final DayZ | Sakhal Survival (PvP)</h1>
 <p class="lead">What this bot records, who can see it, and how to ask for it to be deleted. This is the same notice players see with <code>/privacyinfo</code> in Discord,
 for anyone who plays on the server without using our Discord.</p>
-<p class="lead">It covers both of our Nasdara servers: <strong>The Final Dayz</strong> (PvE) and <strong>The Final Dayz Nasdara PvP</strong>. Each server has its own Discord and its own copy of the bot with a separate database; nothing is shared between them. Where something applies to only one server, it says so.</p>
-<p class="meta">Last updated November 23, 2026</p>
+<p class="lead">It covers both of our servers: <strong>The Final Dayz</strong> (PvE, Nasdara) and <strong>The Final DayZ | Sakhal Survival</strong> (PvP, Sakhal; called the PvP server below). Each server has its own Discord and its own copy of the bot with a separate database; nothing is shared between them. Where something applies to only one server, it says so.</p>
+<p class="meta">Last updated December 14, 2026</p>
 <section>
 <h2>Where the information comes from</h2>
 <ul>
@@ -53,6 +53,7 @@ for anyone who plays on the server without using our Discord.</p>
   <li>Chicken toss: each throw (distance, angle, power, time) by Discord ID.</li>
   <li>Kill leaderboard (PvP server): every player kill (killer, victim, weapon, distance, place, time, and the victim's playtime), kept about 90 days for the leaderboard, prizes and staff review.</li>
   <li>Combat-log fines (PvP server): your PSN, the other player in the fight, when the fight and the logout happened, and the amount.</li>
+  <li>Survivor's Journal (PvP server, when it's switched on): which story pages you've found and when, by Discord ID, and whether you've opened them. Pages are found from your registered PSN's position in the server log; players who haven't used <code>/register</code> are not tracked for the journal.</li>
   <li>Bans, and PvE strikes (PvE server only).</li>
 </ul>
 </section>
@@ -66,12 +67,13 @@ for anyone who plays on the server without using our Discord.</p>
   <li><strong>Anyone in that server's Discord</strong> can look up: your game stats (<code>/stats</code>), your bot money (<code>/balance</code>), which PSN belongs to which Discord member (<code>/whois</code>), who is online right now (<code>/server status</code>), faction members and their PSNs (<code>/faction info</code>), how many PvE strikes a PSN has (<code>/strikes view</code>, PvE server).</li>
   <li><strong>Posted in channels:</strong> the killfeed (kills and deaths, weapon, distance, and on the PvP server kill streaks); the PSN of the first player to reach a supply drop; the PSN of players who finish a scavenger hunt; on the PvP server, the PSN of players fined for combat logging and the amount, and the kill leaderboard (PSNs and kill counts) with its weekly and monthly winners; leaderboards (<code>/top</code>, <code>/chicken top</code>), money transfers and casino and chicken toss results, in the channel where they're used.</li>
   <li><strong>Staff only:</strong> when players join and leave the game server, tickets, bans, strikes and registrations, combat-log fines (who, the other player, when), kills flagged as possible farming (with the kills between the two players), every build and where it was placed, and flagged builds, shop purchases, where players are and have been (last 7 days), for a player report: the reported player's kills, building and positions around that time.</li>
+  <li><strong>Survivor's Journal (PvP server):</strong> only you see your own journal (<code>/journal</code> answers privately). Nothing about it is posted in channels. Staff see totals without names, and can add or remove a page in a player's journal to fix a mistake.</li>
   <li><strong>Base alerts:</strong> if a base has alerts on, its owner, members and faction channel are told the PSN of anyone who comes within 150 m.</li>
 </ul>
 </section>
 <section>
 <h2>Messages the bot sends you</h2>
-<p>Direct messages about registration, your starting balance, shop deliveries, scavenger hunt clues and prizes, base alerts, declined base applications, a summary when your ticket closes (results and staff notes), inactive-base reminders, faction invites, PvE strikes (PvE server), combat-log fines (PvP server), an automatic ban for building in a protected area.</p>
+<p>Direct messages about registration, your starting balance, shop deliveries, scavenger hunt clues and prizes, base alerts, declined base applications, a summary when your ticket closes (results and staff notes), inactive-base reminders, faction invites, PvE strikes (PvE server), combat-log fines (PvP server), an automatic ban for building in a protected area, new pages in your Survivor's Journal (PvP server).</p>
 </section>
 <section>
 <h2>Who else handles it</h2>
@@ -88,7 +90,7 @@ for anyone who plays on the server without using our Discord.</p>
 <ul>
   <li>Map positions: about 7 days, then deleted automatically.</li>
   <li>Kill leaderboard records (PvP server): about 90 days, then deleted automatically.</li>
-  <li><strong>Everything else has no automatic expiry right now</strong>: stats, money and transaction history, shop orders and delivery spots, bases, faction history, combat-log fines, strikes, verification attempts and ticket records stay until they're deleted.</li>
+  <li><strong>Everything else has no automatic expiry right now</strong>: stats, money and transaction history, shop orders and delivery spots, bases, faction history, combat-log fines, Survivor's Journal pages, strikes, verification attempts and ticket records stay until they're deleted.</li>
   <li>Messages the bot posted in channels stay until staff delete them.</li>
   <li>If a feature is switched off, the records it already made are still kept until they're deleted.</li>
 </ul>
